@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HW 3.1 (L08)</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <form class="main-form">
+      <fieldset>
+        <legend>Имя</legend>
+        <input type="text" placeholder="Фамилия" class="input-text" />
+        <input type="text" placeholder="Имя" class="input-text" />
+      </fieldset>
+
+      <div class="form-row">
+        <fieldset class="half-width">
+          <legend>Пол</legend>
+          <label
+            ><input type="radio" name="gender" value="male" /> Мужской</label
+          >
+          <label
+            ><input type="radio" name="gender" value="female" /> Женский</label
+          >
+          <label class="no-margin"
+            ><input type="radio" name="gender" value="other" /> Не хочу
+            говорить</label
+          >
+        </fieldset>
+
+        <fieldset class="half-width">
+          <legend>Получать рассылку по</legend>
+          <label
+            ><input type="checkbox" name="newsletter" value="email" />
+            Email</label
+          >
+          <label class="no-margin"
+            ><input type="checkbox" name="newsletter" value="sms" /> SMS</label
+          >
+        </fieldset>
+      </div>
+      <button type="submit" class="submit-btn">Отправить</button>
+    </form>
+  </body>
+</html>

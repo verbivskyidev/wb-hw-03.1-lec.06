@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+
+.main-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  background-color: #e4f7f7;
+  padding: 12px 15px;
+  max-width: 600px;
+  margin: 0 auto;
+
+  border-radius: 4px;
+}
+
+fieldset {
+  background-color: white;
+  border: 1px solid #b0b0b0;
+  padding: 8px 12px 12px 12px;
+}
+
+legend {
+  font-size: 14px;
+  color: #333;
+  padding: 0 4px;
+}
+
+.input-text {
+  width: 100%;
+  margin-bottom: 6px;
+  padding: 4px 6px;
+  border: 1px solid #b0b0b0;
+  border-radius: 3px;
+  outline: none;
+  font-size: 13px;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.half-width {
+  width: 48%;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+}
+
+.submit-btn {
+  align-self: center;
+  margin-top: 1px;
+  padding: 2px 8px;
+
+  font-size: 13px;
+  color: #333;
+  background-color: #f5f5f5;
+  border: 1px solid #a0a0a0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #e8e8e8;
+}
+
+.no-margin {
+  margin-bottom: 0;
+}
